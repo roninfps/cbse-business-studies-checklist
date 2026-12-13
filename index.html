@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Detailed interactive Class 12 CBSE Business Studies syllabus completion checklist — 12 chapters, topic by topic.">
+<link rel="icon" href="data:,">
+<title>Class 12 CBSE Business Studies Syllabus Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080a; --bg2:#081014; --card:rgba(13,22,26,.78); --card2:rgba(17,29,34,.9);
+  --line:rgba(148,210,199,.16); --line2:rgba(148,210,199,.32);
+  --ink:#eef7f3; --muted:#a7bcb4; --faint:#7d938a;
+  --teal:#2ee6b8; --teal2:#19b8d6; --violet:#9b7bff; --gold:#ffc94d; --rose:#ff7a9c;
+  --radius:20px; --dock-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.5; overflow-x:hidden;
+  padding-bottom:calc(var(--dock-h) + 34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+::selection{background:rgba(46,230,184,.35)}
+a{color:var(--teal)}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:8px}
+
+/* ---------- vgpu / motion-bits backdrop ---------- */
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora::before,.aurora::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{width:62vw;height:62vw;min-width:420px;min-height:420px;left:-18vw;top:-26vw;
+  background:radial-gradient(circle at 35% 35%,rgba(46,230,184,.55),rgba(25,184,214,.18) 55%,transparent 72%);
+  animation:drift1 22s ease-in-out infinite alternate}
+.aurora::after{width:56vw;height:56vw;min-width:380px;min-height:380px;right:-16vw;top:8vh;
+  background:radial-gradient(circle at 60% 40%,rgba(155,123,255,.5),rgba(255,201,77,.14) 58%,transparent 74%);
+  animation:drift2 26s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(9vw,7vh) scale(1.12)}}
+@keyframes drift2{to{transform:translate(-8vw,10vh) scale(1.08)}}
+.grid-overlay{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(148,210,199,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,210,199,.045) 1px,transparent 1px);
+  background-size:54px 54px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:26px 18px 10px}
+
+/* ---------- hero ---------- */
+.hero{padding:22px 4px 8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+h1{font-family:"Sora",sans-serif;font-size:clamp(2rem,5.6vw,3.55rem);line-height:1.06;font-weight:800;margin:0 0 14px;letter-spacing:-.02em;max-width:16ch}
+h1 .grad{background:linear-gradient(92deg,var(--teal),var(--teal2) 45%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--muted);font-size:1.02rem;max-width:68ch;margin:0 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;color:var(--muted);font-size:.9rem}
+.legend b{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;
+  padding:2px 8px;border-radius:999px;vertical-align:2px;white-space:nowrap}
+.tag.e{color:#06251c;background:var(--teal)}
+.tag.s{color:var(--gold);border:1px solid rgba(255,201,77,.55);background:rgba(255,201,77,.08)}
+
+/* ---------- dashboard ---------- */
+.dash{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.dash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(520px circle at var(--mx,18%) var(--my,0%),rgba(46,230,184,.13),transparent 62%)}
+.dash-top{display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative}
+.ringbox{position:relative;width:148px;height:148px;flex:0 0 auto}
+.ringbox svg{transform:rotate(-90deg);width:100%;height:100%;display:block}
+.ring-bg{fill:none;stroke:rgba(148,210,199,.16);stroke-width:11}
+.ring-fg{fill:none;stroke:url(#ringGrad);stroke-width:11;stroke-linecap:round;transition:stroke-dashoffset .7s cubic-bezier(.22,1,.36,1)}
+.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-label .pct{font-family:"Sora",sans-serif;font-size:2.15rem;font-weight:800;line-height:1}
+.ring-label .cap{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.stats{flex:1 1 420px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:rgba(5,10,12,.5);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+.stat .num{font-family:"JetBrains Mono",monospace;font-size:1.28rem;font-weight:700;line-height:1.15}
+.stat .lbl{color:var(--muted);font-size:.8rem;margin-top:4px}
+.bar-track{margin-top:20px;height:14px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;position:relative}
+.bar-fill{height:100%;width:0%;border-radius:999px;
+  background:linear-gradient(90deg,var(--teal),var(--teal2),var(--violet));
+  box-shadow:0 0 18px rgba(46,230,184,.55);transition:width .7s cubic-bezier(.22,1,.36,1)}
+.bar-note{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.87rem;margin-top:9px}
+.bar-note strong{color:var(--ink)}
+
+/* ---------- toolbar ---------- */
+.toolbar{position:sticky;top:10px;z-index:20;margin-top:18px;background:rgba(7,14,17,.88);
+  border:1px solid var(--line);border-radius:16px;padding:12px;backdrop-filter:blur(16px)}
+.toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 220px;display:flex;align-items:center;gap:9px;background:rgba(5,10,12,.65);
+  border:1px solid var(--line);border-radius:12px;padding:0 13px;min-height:44px}
+.search svg{flex:0 0 auto;opacity:.7}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--ink);min-height:42px;outline:none}
+.search input::placeholder{color:var(--faint)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem;transition:all .2s}
+.seg button:hover,.btn:hover{color:var(--ink);border-color:var(--line2)}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.danger{color:var(--rose);border-color:rgba(255,122,156,.4)}
+.btn.danger:hover{background:rgba(255,122,156,.12);color:#ffb3c6}
+.toolbar-row + .toolbar-row{margin-top:10px}
+.save-note{color:var(--faint);font-size:.83rem;margin:10px 2px 0}
+.save-note strong{color:var(--muted)}
+
+/* ---------- chapters ---------- */
+.chapter{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(12px);overflow:hidden;position:relative;scroll-margin-top:128px}
+.chapter::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(560px circle at var(--mx,50%) var(--my,0%),hsla(var(--hue,165),90%,62%,.12),transparent 62%)}
+.chapter:hover::before{opacity:1}
+.chapter.done{border-color:rgba(46,230,184,.55)}
+.ch-head{position:relative;padding:20px 22px 16px}
+.ch-head-main{display:flex;gap:16px;align-items:flex-start}
+.ch-num{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;color:#06251c;
+  background:linear-gradient(140deg,hsl(var(--hue,165),88%,62%),hsl(calc(var(--hue,165) + 42),85%,58%));
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  box-shadow:0 6px 22px hsla(var(--hue,165),90%,55%,.35)}
+.ch-titlebox{flex:1;min-width:0}
+.ch-titlebox h2{font-family:"Sora",sans-serif;font-size:clamp(1.25rem,3vw,1.6rem);margin:2px 0 5px;line-height:1.2;letter-spacing:-.01em}
+.ch-focus{color:var(--muted);font-size:.93rem;margin:0;max-width:72ch}
+.ch-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.pill{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:rgba(5,10,12,.45)}
+.pill b{color:var(--ink)}
+.pill.count{color:var(--teal);border-color:rgba(46,230,184,.45)}
+.ch-actions{display:flex;gap:7px;flex-wrap:wrap;flex:0 0 auto}
+.mini-btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:7px 13px;font-size:.82rem;font-weight:700;min-height:38px;transition:all .2s}
+.mini-btn:hover{color:var(--ink);border-color:var(--line2)}
+.ch-bar{height:8px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;margin-top:16px}
+.ch-bar-fill{height:100%;width:0%;border-radius:999px;transition:width .6s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(90deg,hsl(var(--hue,165),88%,58%),hsl(calc(var(--hue,165) + 42),85%,60%))}
+.ch-body{position:relative;padding:4px 22px 20px}
+.chapter.collapsed .ch-body{display:none}
+.group{margin-top:18px}
+.group h3{font-family:"Sora",sans-serif;font-size:.98rem;margin:0 0 4px;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.group h3 .g-count{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);font-weight:700}
+.items{list-style:none;margin:6px 0 0;padding:0}
+.item label{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:11px;cursor:pointer;min-height:44px;transition:background .18s}
+.item label:hover{background:rgba(148,210,199,.06)}
+.item input[type="checkbox"]{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:23px;height:23px;margin-top:1px;
+  border:2px solid rgba(148,210,199,.5);border-radius:7px;background:rgba(5,10,12,.55);cursor:pointer;position:relative;transition:all .18s}
+.item input[type="checkbox"]:hover{border-color:var(--teal)}
+.item input[type="checkbox"]:checked{background:var(--teal);border-color:var(--teal);box-shadow:0 0 12px rgba(46,230,184,.5)}
+.item input[type="checkbox"]:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:12px;
+  border:solid #06251c;border-width:0 3px 3px 0;transform:rotate(43deg)}
+.item .txt{flex:1;color:#d9e8e1;font-size:.96rem}
+.item.done .txt{color:var(--faint);text-decoration:line-through;text-decoration-color:rgba(46,230,184,.65);text-decoration-thickness:1.5px}
+.item .tag{margin-top:3px}
+.empty{display:none;margin-top:22px;text-align:center;color:var(--muted);border:1px dashed var(--line2);
+  border-radius:var(--radius);padding:38px 20px;background:rgba(8,16,20,.6)}
+.empty.show{display:block}
+footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6px;max-width:72ch;margin:0 auto}
+
+/* ---------- dock ---------- */
+.dock{position:fixed;left:50%;transform:translateX(-50%);z-index:30;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  width:min(640px,calc(100vw - 16px));display:flex;gap:2px;padding:7px;
+  background:rgba(7,14,17,.9);border:1px solid var(--line2);border-radius:18px;backdrop-filter:blur(18px);
+  box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.dock button{flex:1;min-width:0;min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);
+  font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.86rem;position:relative;transition:all .2s;padding:4px 0}
+.dock button:hover{color:var(--ink);background:rgba(148,210,199,.1)}
+.dock button.active{color:#06251c;background:var(--teal)}
+.dock button .dot{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold);display:none}
+.dock button.partial .dot{display:block}
+.dock button.complete{color:var(--teal)}
+.dock button.complete.active{color:#06251c}
+
+/* ---------- modal + toast ---------- */
+.modal-back{position:fixed;inset:0;z-index:50;background:rgba(2,5,6,.72);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:18px}
+.modal-back.show{display:flex}
+.modal{background:var(--card2);border:1px solid var(--line2);border-radius:18px;padding:24px;max-width:430px;width:100%}
+.modal h2{font-family:"Sora",sans-serif;margin:0 0 10px;font-size:1.25rem}
+.modal p{color:var(--muted);margin:0 0 20px}
+.modal-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.btn.solid{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.solid-red{background:var(--rose);color:#2b0712;border-color:var(--rose)}
+.toast{position:fixed;left:50%;transform:translate(-50%,16px);z-index:60;opacity:0;pointer-events:none;
+  bottom:calc(var(--dock-h) + 26px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  background:rgba(9,20,23,.95);border:1px solid rgba(46,230,184,.5);color:var(--ink);
+  padding:11px 18px;border-radius:999px;font-weight:700;font-size:.9rem;transition:all .3s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .wrap{padding:18px 12px 6px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dash{padding:18px 15px}
+  .dash-top{justify-content:center}
+  .ringbox{width:128px;height:128px}
+  .ch-head{padding:17px 15px 13px}
+  .ch-body{padding:2px 12px 16px}
+  .ch-head-main{flex-wrap:wrap}
+  .ch-actions{width:100%}
+  .ch-actions .mini-btn{flex:1}
+  .item .txt{font-size:.93rem}
+  .toolbar{top:6px}
+  .chapter{scroll-margin-top:196px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  #particles,.aurora,.grid-overlay,.dock,.toolbar,.toast,.modal-back,.ch-actions{display:none !important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .chapter,.dash{background:#fff;border-color:#ccc;break-inside:avoid}
+  .chapter.collapsed .ch-body{display:block}
+  .item .txt,.ch-focus,.lede,.legend{color:#222}
+  h1 .grad{color:#111;-webkit-text-fill-color:#111}
+}
+</style>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">CBSE Class 12 · Business Studies · Board Revision Tracker</p>
+    <h1>Tick the syllabus. <span class="grad">Own the paper.</span></h1>
+    <p class="lede">Every chapter of the current CBSE / NCERT Class 12 Business Studies syllabus — Part A: Principles &amp; Functions of Management, Part B: Business Finance &amp; Marketing — broken into broad topics and detailed subtopics: definitions, features, principles, functions, processes, distinctions and the case-study application points examiners love. Tick each subtopic only when you can recall it and apply it to a case without looking.</p>
+    <div class="legend">
+      <span><span class="tag e">ESSENTIAL</span> <b>Board core</b> — finish these first, in every chapter.</span>
+      <span><span class="tag s">SUPPLEMENTARY</span> <b>Revision stretch</b> — extra distinctions, theory depth and drill work for full marks.</span>
+    </div>
+  </header>
+
+  <section class="dash reveal" id="dash" aria-label="Overall progress">
+    <div class="dash-top">
+      <div class="ringbox">
+        <svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2ee6b8"/><stop offset="55%" stop-color="#19b8d6"/><stop offset="100%" stop-color="#9b7bff"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="74" cy="74" r="62"></circle>
+          <circle class="ring-fg" id="ringFg" cx="74" cy="74" r="62"></circle>
+        </svg>
+        <div class="ring-label"><span class="pct" id="overallPct">0%</span><span class="cap">Complete</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" id="statDone">0 / 0</div><div class="lbl">Subtopics completed</div></div>
+        <div class="stat"><div class="num" id="statEssential">0 / 0</div><div class="lbl">Essential subtopics done</div></div>
+        <div class="stat"><div class="num" id="statChapters">0 / 12</div><div class="lbl">Chapters fully finished</div></div>
+        <div class="stat"><div class="num" id="statTime">—</div><div class="lbl">Suggested study time left*</div></div>
+      </div>
+    </div>
+    <div class="bar-track" role="progressbar" aria-label="Overall syllabus completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barTrack">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+    <div class="bar-note">
+      <span id="barMsg"><strong>Start with Chapter 1.</strong> One honest tick at a time.</span>
+      <span>*First-pass estimate: NCERT + examples + PYQs. Revision rounds run far faster.</span>
+    </div>
+  </section>
+
+  <div class="toolbar" role="region" aria-label="Checklist controls">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a7bcb4" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input type="search" id="searchInput" placeholder="Search a topic — e.g. Fayol, Maslow, SEBI, branding…" aria-label="Search subtopics">
+      </label>
+      <div class="seg" id="filterSeg" role="group" aria-label="Filter subtopics">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="E" aria-pressed="false">Essential</button>
+        <button type="button" data-filter="S" aria-pressed="false">Supplementary</button>
+        <button type="button" data-filter="remaining" aria-pressed="false">Remaining</button>
+        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <button type="button" class="btn" id="expandBtn">Expand all</button>
+      <button type="button" class="btn" id="collapseBtn">Collapse all</button>
+      <button type="button" class="btn" id="exportBtn">Export progress</button>
+      <button type="button" class="btn" id="importBtn">Import progress</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button type="button" class="btn" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn danger" id="resetBtn">Reset progress</button>
+    </div>
+    <p class="save-note"><strong>Your ticks auto-save</strong> in this browser and come back when you reload. Use <strong>Export progress</strong> to back them up or move them to another device, and <strong>Import progress</strong> to restore that file anywhere.</p>
+  </div>
+
+  <main id="chapters"></main>
+  <div class="empty" id="emptyState">
+    <p style="margin:0 0 6px;font-weight:800;color:var(--ink)">Nothing matches that filter.</p>
+    <p style="margin:0">Try a different search word, or switch the filter back to “All”.</p>
+  </div>
+
+  <footer>
+    Built on the current rationalised NCERT Class 12 Business Studies textbooks (Part I &amp; Part II) and CBSE syllabus — deleted topics (LPG impact, money-market instruments detail, floatation methods) are excluded.
+    Chapter marks shown are the usual approximate CBSE theory weightage (80-mark paper; Part A 50 + Part B 30) and can shift slightly year to year.
+    Suggested times assume a first proper pass with NCERT examples, in-text questions, exercises and previous-year questions.
+  </footer>
+</div>
+
+<nav class="dock" id="dock" aria-label="Jump to chapter"></nav>
+
+<div class="modal-back" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h2 id="resetTitle">Reset all progress?</h2>
+    <p id="resetText">Every tick in all 12 chapters will be cleared. Export your progress first if you want a backup.</p>
+    <div class="modal-btns">
+      <button type="button" class="btn" id="resetCancel">Keep my ticks</button>
+      <button type="button" class="btn solid-red" id="resetConfirm">Yes, reset everything</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* E = Essential (board core) · S = Supplementary (revision stretch) */
+var CHAPTERS = [
+{title:"Nature and Significance of Management", time:"6–8 hrs", hours:7, marks:6, hue:165,
+ focus:"Part A opener: what management is, why it matters, and coordination as its essence. Case studies love levels of management and the science / art / profession debate.",
+ groups:[
+  {name:"Concept of management", items:[
+   ["Management defined (NCERT): getting things done through others, efficiently and effectively","E"],
+   ["Effectiveness vs efficiency — doing the right task vs doing it at minimum cost; both together","E"],
+   ["Features of management: goal-oriented, pervasive, multidimensional (work, people, operations)","E"],
+   ["Features continued: continuous process, group activity, dynamic function, intangible force","E"],
+   ["Case-study spotting: identify the feature of management from a business situation","E"]]},
+  {name:"Objectives of management", items:[
+   ["Organisational objectives: survival, profit, growth — with examples","E"],
+   ["Social objectives: quality goods at fair prices, employment, eco-friendly methods, amenities","E"],
+   ["Personal objectives: fair remuneration, growth, recognition, good working conditions","E"],
+   ["Reconciling the three sets of objectives — case application","S"]]},
+  {name:"Importance of management", items:[
+   ["Helps in achieving group goals; increases efficiency (optimum use of resources)","E"],
+   ["Creates a dynamic organisation; helps in achieving personal objectives","E"],
+   ["Helps in development of society; provides vision and leadership","E"],
+   ["Case-study: quote the importance point matching the situation described","E"]]},
+  {name:"Nature of management: science, art, profession", items:[
+   ["Management as a science: systematised body of knowledge, principles from observation, universal validity — but not an exact science (human behaviour)","E"],
+   ["Management as an art: personalised application, practice & creativity, existence of theoretical knowledge","E"],
+   ["Management as a profession: specialised knowledge, formal education, code of conduct, service motive, restricted entry — why it is not a full-fledged profession in India","E"],
+   ["Difference table: science vs art vs profession features","S"]]},
+  {name:"Levels of management & functions", items:[
+   ["Top level: chairman, CEO, MD — framing policies, overall objectives, welfare & survival","E"],
+   ["Middle level: departmental / divisional heads — interpreting policies, assigning duties, motivating","E"],
+   ["Supervisory / operational level: foremen, supervisors — day-to-day work, quality, safety, grievances","E"],
+   ["Case-study: identify the level from the function performed (most repeated question type)","E"],
+   ["The five functions: planning, organising, staffing, directing, controlling — one-line essence of each","E"]]},
+  {name:"Coordination — the essence of management", items:[
+   ["Coordination defined: integrating group efforts for unity of action","E"],
+   ["Features: integrates group efforts, ensures unity of action, continuous, pervasive, responsibility of all managers, deliberate function","E"],
+   ["Importance: growth in size, functional differentiation, specialisation","E"],
+   ["Coordination is the essence of management, not a separate function — justify with all five functions","E"],
+   ["NCERT exercise + previous-year case studies on levels, features and coordination","S"]]}]},
+{title:"Principles of Management", time:"7–9 hrs", hours:8, marks:6, hue:190,
+ focus:"Fayol's 14 principles and Taylor's scientific management — the most case-study-dense chapter in Part A. Learn to name the principle from the violation described.",
+ groups:[
+  {name:"Concept, nature & significance of principles", items:[
+   ["Principles of management defined: general guidelines for decision-making and behaviour","E"],
+   ["Nature: universal applicability, general guidelines, formed by practice & experimentation, flexible, mainly behavioural, cause-and-effect relationship, contingent","E"],
+   ["Significance: providing useful insights, optimum utilisation of resources, scientific decisions, meeting changing environment, fulfilling social responsibility, management training / education / research","E"]]},
+  {name:"Fayol's principles of general management (14)", items:[
+   ["Division of work; authority & responsibility (balance; responsibility from authority)","E"],
+   ["Discipline; unity of command (one boss) vs unity of direction (one head, one plan)","E"],
+   ["Subordination of individual interest to general interest; remuneration of personnel (fair, satisfying both)","E"],
+   ["Centralisation & decentralisation (balance, no absolute); scalar chain & gang plank (Fayol's bridge)","E"],
+   ["Order (material & social); equity (kindness + justice, no discrimination)","E"],
+   ["Stability of tenure of personnel; initiative (encourage suggestions)","E"],
+   ["Esprit de corps (team spirit, 'I' to 'We'); one-line violation example for each of the 14","E"],
+   ["Case-study drill: identify the principle violated / followed in a paragraph (board favourite)","E"]]},
+  {name:"Taylor's scientific management", items:[
+   ["Scientific management defined: knowing exactly what you want men to do, in the best & cheapest way","E"],
+   ["Principle 1: science, not rule of thumb; Principle 2: harmony, not discord (mental revolution)","E"],
+   ["Principle 3: cooperation, not individualism; Principle 4: development of each person to greatest efficiency & prosperity","E"],
+   ["Technique: functional foremanship (8 specialists — 4 planning, 4 production) & its diagram","E"],
+   ["Technique: standardisation & simplification of work (standards for process, material, time, machinery)","E"],
+   ["Technique: method study (best method, layout), motion study (eliminate wasteful movements)","E"],
+   ["Technique: time study (standard time, fair day's work), fatigue study (rest intervals)","E"],
+   ["Technique: differential piece wage system (higher rate above standard, lower below)","E"],
+   ["Case-study drill: name the Taylor principle / technique from the situation","E"]]},
+  {name:"Comparisons & application", items:[
+   ["Fayol vs Taylor: focus, perspective, applicability, basis, personality, expression of principles","E"],
+   ["Similarities: both improve management practice, human factor, scientific observation","S"],
+   ["Modern relevance: principles in today's organisations (e.g. division of work, equity, initiative)","S"],
+   ["NCERT exercise + previous-year case studies (principles identification sets)","S"]]}]},
+{title:"Business Environment", time:"4–5 hrs", hours:4.5, marks:4, hue:215,
+ focus:"Short chapter, steady marks: meaning, importance and the dimensions of business environment. (LPG impact of government policy is deleted — skip it.)",
+ groups:[
+  {name:"Concept & features", items:[
+   ["Business environment defined: sum total of all external forces affecting the business","E"],
+   ["Features: totality of external forces, specific & general forces, interrelatedness, dynamic nature, uncertainty, complexity, relativity","E"],
+   ["Specific forces (customers, suppliers, competitors, investors) vs general forces (social, political, legal, technological)","E"]]},
+  {name:"Importance of business environment", items:[
+   ["First-mover advantage; warning signal for threats; tapping useful resources","E"],
+   ["Coping with rapid changes; assisting in planning & policy formulation; improving performance","E"],
+   ["Case-study: identify the importance point from a company's response to change","E"]]},
+  {name:"Dimensions of business environment", items:[
+   ["Economic environment: interest rates, inflation, GDP, disposable income, money supply","E"],
+   ["Social environment: customs, traditions, values, demographic trends, literacy, life expectancy","E"],
+   ["Technological environment: scientific improvements, innovation, e-commerce, automation","E"],
+   ["Political environment: political stability, government attitude, ideology of ruling party","E"],
+   ["Legal environment: Companies Act, Consumer Protection Act, advertising rules, court judgements","E"],
+   ["Case-study drill: name the dimension from the change described (e.g. ban on plastic = legal + social)","E"],
+   ["NCERT exercise + previous-year questions on dimensions","S"]]}]},
+{title:"Planning", time:"5–7 hrs", hours:6, marks:7, hue:240,
+ focus:"First management function: process, importance, limitations and types of plans. The distinctions between plan types are asked again and again.",
+ groups:[
+  {name:"Concept & features of planning", items:[
+   ["Planning defined: deciding in advance what to do and how to do it; bridging gap between where we are and where we want to go","E"],
+   ["Features: focuses on objectives, primary function, pervasive, continuous, futuristic, involves decision-making, mental exercise","E"],
+   ["Planning vs forecasting; planning is looking ahead, controlling is looking back (link to Ch. 8)","S"]]},
+  {name:"Importance of planning", items:[
+   ["Provides direction; reduces risks of uncertainty; reduces overlapping & wasteful activities","E"],
+   ["Promotes innovative ideas; facilitates decision-making; establishes standards for controlling","E"],
+   ["Case-study: match the importance point to the situation","E"]]},
+  {name:"Limitations of planning", items:[
+   ["Leads to rigidity; may not work in a dynamic environment; reduces creativity","E"],
+   ["Involves huge costs; time-consuming; does not guarantee success (false sense of security)","E"],
+   ["External limitations: natural calamities, competitors' strategies, government policy changes","S"]]},
+  {name:"Planning process", items:[
+   ["Step 1–3: setting objectives → developing premises (assumptions) → identifying alternative courses of action","E"],
+   ["Step 4–6: evaluating alternatives → selecting the best alternative → implementing the plan","E"],
+   ["Step 7: follow-up action (monitoring); flowchart of the 7 steps in order","E"],
+   ["Case-study: identify the step of the planning process described","E"]]},
+  {name:"Types of plans", items:[
+   ["Single-use plans (used once) vs standing plans (repeated use) — examples of each","E"],
+   ["Objectives: end results, measurable, time-bound; Strategy: comprehensive plan for competitive advantage","E"],
+   ["Policy: general statement guiding decision-making; Procedure: chronological sequence of steps","E"],
+   ["Method: prescribed way of performing a task; Rule: specific statement of what must / must not be done","E"],
+   ["Programme: detailed statement of a project (objectives, policies, procedures, budget); Budget: statement of expected results in numerical terms","E"],
+   ["Distinctions: policy vs procedure, method vs procedure, rule vs policy, programme vs budget, strategy vs policy","E"],
+   ["Case-study drill: identify the type of plan from the example given","E"],
+   ["NCERT exercise + previous-year questions on plan types","S"]]}]},
+{title:"Organising", time:"6–8 hrs", hours:7, marks:7, hue:265,
+ focus:"Structure, delegation and decentralisation. Formal vs informal organisation and functional vs divisional structure distinctions are perennial board questions.",
+ groups:[
+  {name:"Concept & process of organising", items:[
+   ["Organising defined: identifying & grouping work, assigning duties, establishing authority relationships","E"],
+   ["Steps: identification & division of work → departmentalisation → assignment of duties → establishing reporting relationships","E"],
+   ["Importance: benefits of specialisation, clarity in working relationships, optimum utilisation of resources","E"],
+   ["Importance continued: adaptation to change, effective administration, development of personnel, expansion & growth","E"]]},
+  {name:"Organisational structure", items:[
+   ["Organisational structure defined: framework within which managerial & operating tasks are performed","E"],
+   ["Functional structure: grouping by function (production, marketing, finance, HR) — diagram","E"],
+   ["Functional structure: advantages (specialisation, control, training, efficiency) & disadvantages (departmental interest, coordination difficulty, inflexibility)","E"],
+   ["Divisional structure: grouping by product line, each division self-contained — diagram","E"],
+   ["Divisional structure: advantages (product specialisation, accountability, expansion, flexibility) & disadvantages (duplication, costly, conflict over resources)","E"],
+   ["Functional vs divisional structure: basis, responsibility, managerial development, cost, coordination, suitability","E"],
+   ["Case-study: choose the suitable structure for the company described and justify","E"]]},
+  {name:"Formal & informal organisation", items:[
+   ["Formal organisation: deliberately designed structure, defined authority–responsibility, official relationships","E"],
+   ["Formal: advantages (systematic working, accountability, unity of command, stability) & disadvantages (delay, rigidity, ignores social needs)","E"],
+   ["Informal organisation: network of social relationships arising spontaneously; grapevine communication","E"],
+   ["Informal: advantages (fast communication, social needs, feedback, cohesion) & disadvantages (rumours, resistance to change, pressure to conform)","E"],
+   ["Formal vs informal organisation: origin, authority, behaviour, communication flow, stability, purpose","E"]]},
+  {name:"Delegation", items:[
+   ["Delegation defined: downward transfer of authority from superior to subordinate","E"],
+   ["Elements: authority (right to command, flows downward, can be delegated), responsibility (obligation, flows upward, cannot be fully delegated)","E"],
+   ["Accountability: answerability for final outcome, flows upward, cannot be delegated — the golden rule of balance","E"],
+   ["Importance of delegation: effective management, employee development, motivation, basis of management hierarchy, better coordination, growth facilitation","E"],
+   ["Case-study: spot which element of delegation is missing / violated","E"]]},
+  {name:"Decentralisation", items:[
+   ["Decentralisation defined: systematic dispersal of decision-making authority to lower levels","E"],
+   ["Importance: develops initiative, managerial talent, quick decisions, relief to top management, facilitates growth, better control","E"],
+   ["Delegation vs decentralisation: scope, nature, purpose, freedom of action, status","E"],
+   ["Centralisation vs decentralisation balance (link to Fayol's principle)","S"],
+   ["NCERT exercise + previous-year case studies on structure & delegation","S"]]}]},
+{title:"Staffing", time:"6–8 hrs", hours:7, marks:7, hue:290,
+ focus:"HRM, the staffing process, recruitment sources, selection, training methods. Internal vs external sources and on-the-job vs off-the-job distinctions carry the chapter.",
+ groups:[
+  {name:"Concept & importance of staffing", items:[
+   ["Staffing defined: finding the right people for the right job; human resource management (HRM) defined","E"],
+   ["Staffing as part of HRM; specialised HR activities: recruitment, compensation, training, appraisal, welfare, grievances, legal compliance","E"],
+   ["Importance: competent personnel, higher performance, survival & growth, optimum utilisation of human resources, improved job satisfaction & morale","E"],
+   ["Staffing as a pervasive, continuous function; staffing & human resource planning link","S"]]},
+  {name:"Staffing process", items:[
+   ["Step 1–2: estimating manpower requirements (workload & workforce analysis) → recruitment","E"],
+   ["Step 3–5: selection → placement & orientation → training & development","E"],
+   ["Step 6–8: performance appraisal → promotion & career planning → compensation","E"],
+   ["Flowchart of the 8 steps in order; case-study: identify the step described","E"]]},
+  {name:"Recruitment: internal sources", items:[
+   ["Recruitment defined: searching prospective employees & stimulating them to apply (positive process)","E"],
+   ["Internal sources: transfers, promotions (vertical shifting with higher status/pay)","E"],
+   ["Internal: merits (motivation, economy, no induction, better selection) & limitations (limited choice, no fresh talent, lethargy, frequent transfers reduce productivity)","E"]]},
+  {name:"Recruitment: external sources", items:[
+   ["Direct recruitment (notice board, casual callers); casual callers / unsolicited applicants; media advertisements","E"],
+   ["Employment exchange; placement agencies & management consultants; campus recruitment","E"],
+   ["Recommendations of employees; labour contractors; advertising on television; web publishing (e-recruitment)","E"],
+   ["External: merits (qualified personnel, wider choice, fresh talent, competitive spirit) & limitations (costly, lengthy, dissatisfaction among existing staff)","E"],
+   ["Internal vs external sources of recruitment: cost, choice, motivation, fresh talent, time","E"],
+   ["Case-study: suggest the suitable source of recruitment for the vacancy described","E"]]},
+  {name:"Selection", items:[
+   ["Selection defined: choosing the best candidate; negative process (rejection) vs recruitment","E"],
+   ["Process: preliminary screening → selection tests → employment interview → reference & background checks","E"],
+   ["Process continued: selection decision → medical examination → job offer → contract of employment","E"],
+   ["Types of tests: intelligence, aptitude, personality, trade, interest tests — what each measures","E"],
+   ["Case-study: identify the selection step / test from the description","E"]]},
+  {name:"Training & development", items:[
+   ["Training (job skills), development (overall growth), education (knowledge & understanding) — distinction","E"],
+   ["Benefits to organisation: systematic learning, higher productivity, readiness for future, higher morale, lower absenteeism & turnover","E"],
+   ["Benefits to employees: better career, higher earnings, safety, confidence & morale","E"]]},
+  {name:"Methods of training", items:[
+   ["On-the-job: apprenticeship programme; coaching (superior as coach, one-to-one)","E"],
+   ["On-the-job: internship training (theory + practical, professional institutes); job rotation","E"],
+   ["Off-the-job: classroom lectures / conferences; films; case study; computer modelling","E"],
+   ["Off-the-job: vestibule training (duplicate setup away from workplace); programmed instruction","E"],
+   ["On-the-job vs off-the-job training: place, cost, real-work exposure, suitability","E"],
+   ["Case-study drill: name the training method from the situation","E"],
+   ["NCERT exercise + previous-year questions on sources & training methods","S"]]}]},
+{title:"Directing", time:"8–10 hrs", hours:9, marks:8, hue:315,
+ focus:"The heaviest chapter of the 6–8 block: supervision, motivation theories, leadership styles and communication barriers. Maslow and Herzberg appear almost every year.",
+ groups:[
+  {name:"Concept, features & importance of directing", items:[
+   ["Directing defined: instructing, guiding, counselling, motivating & leading people to achieve objectives","E"],
+   ["Features: initiates action, takes place at every level, continuous process, flows top to bottom","E"],
+   ["Importance: initiates action, integrates employee efforts, means of motivation, facilitates change, stability & balance","E"],
+   ["Elements of directing: supervision, motivation, leadership, communication","E"]]},
+  {name:"Supervision", items:[
+   ["Supervision defined: overseeing subordinates' work; supervisor as link between workers & management","E"],
+   ["Role / functions of supervisor: day-to-day contact, group unity, on-the-job training, feedback, liaison, control over work, good working environment","E"]]},
+  {name:"Motivation: concept & process", items:[
+   ["Motivation defined: process of stimulating people to action to accomplish desired goals","E"],
+   ["Features: internal feeling, goal-directed, positive or negative, complex process","E"],
+   ["Motivation process: unsatisfied need → tension → drives → search behaviour → satisfied need → reduction of tension (diagram)","E"],
+   ["Importance: performance improvement, changed attitudes, reduced employee turnover, reduced absenteeism, acceptance of change, cordial relations","E"]]},
+  {name:"Maslow's need hierarchy theory", items:[
+   ["Five needs in order: physiological, safety / security, affiliation / social, esteem, self-actualisation (pyramid diagram)","E"],
+   ["Assumptions: behaviour based on needs, hierarchy of importance, satisfied need no longer motivates, higher need emerges after lower is satisfied","E"],
+   ["Case-study: identify the need level from the employee's demand / behaviour","E"],
+   ["Limitations of Maslow's theory (not all needs follow strict order; cultural differences)","S"]]},
+  {name:"Financial & non-financial incentives", items:[
+   ["Incentives defined; financial: pay & allowances, productivity-linked wage incentives, bonus, profit sharing","E"],
+   ["Financial: co-partnership / stock options (ESOP), retirement benefits (PF, pension, gratuity), perquisites","E"],
+   ["Non-financial: status, organisational climate, career advancement opportunity, job enrichment","E"],
+   ["Non-financial: employee recognition programmes, job security, employee participation, employee empowerment","E"],
+   ["Case-study: classify the incentive offered as financial / non-financial and name it","E"]]},
+  {name:"Leadership", items:[
+   ["Leadership defined: influencing people's behaviour to achieve goals willingly","E"],
+   ["Features: ability to influence, change in behaviour, interpersonal relations, goal achievement, continuous process","E"],
+   ["Importance: influences behaviour, personal relations, introduces changes, handles conflicts, trains subordinates","E"],
+   ["Qualities of a good leader: intelligence, self-confidence, initiative, communication skills, motivation skills, social skills, integrity","E"]]},
+  {name:"Leadership styles", items:[
+   ["Autocratic / authoritarian: leader centralises power, gives orders, expects obedience — when suitable","E"],
+   ["Democratic / participative: consultation, participation in decision-making — when suitable","E"],
+   ["Laissez-faire / free-rein: complete freedom to subordinates, leader as facilitator — when suitable","E"],
+   ["Distinction table of the three styles; case-study: identify the style from the manager's behaviour","E"]]},
+  {name:"Communication", items:[
+   ["Communication defined: exchange of ideas, views, facts, feelings between two or more persons","E"],
+   ["Formal communication: official channels, scalar chain; advantages & limitations","E"],
+   ["Informal communication (grapevine): unofficial, fast, distorted — advantages & limitations","E"],
+   ["Formal vs informal communication: origin, flow, speed, reliability, purpose","E"]]},
+  {name:"Barriers to communication & overcoming them", items:[
+   ["Semantic barriers: badly expressed message, symbols with different meanings, faulty translations, unclarified assumptions, technical jargon, body language & gesture decoding","E"],
+   ["Psychological barriers: premature evaluation, lack of attention, loss by transmission & poor retention, distrust","E"],
+   ["Organisational barriers: organisational policy, rules & regulations, status, complexity in structure, organisational facilities","E"],
+   ["Personal barriers: fear of challenge to authority, lack of confidence of superior in subordinates, unwillingness to communicate, lack of proper incentives","E"],
+   ["Measures to overcome: clarify ideas, need-based communication, consult others, awareness of language/tone, convey things of help & value, ensure feedback, communicate for present & future, follow-up, good listener","E"],
+   ["Case-study drill: name the barrier type and the specific barrier from the situation","E"],
+   ["NCERT exercise + previous-year questions on motivation & communication","S"]]}]},
+{title:"Controlling", time:"4–6 hrs", hours:5, marks:5, hue:340,
+ focus:"Closing the management loop: process, importance, limitations, and the planning–controlling relationship. Small chapter, very predictable questions.",
+ groups:[
+  {name:"Concept & features of controlling", items:[
+   ["Controlling defined: measuring actual performance against standards and correcting deviations","E"],
+   ["Features: goal-oriented, pervasive, continuous process, forward-looking (as well as backward-looking)","E"],
+   ["Controlling is not merely post-mortem — it improves future performance","S"]]},
+  {name:"Importance of controlling", items:[
+   ["Accomplishing organisational goals; judging accuracy of standards; making efficient use of resources","E"],
+   ["Improving employee motivation; ensuring order & discipline; facilitating coordination in action","E"]]},
+  {name:"Limitations of controlling", items:[
+   ["Difficulty in setting quantitative standards; little control on external factors (government policy, competition, technology)","E"],
+   ["Resistance from employees (seen as restriction on freedom); costly affair for small organisations","E"]]},
+  {name:"Controlling process", items:[
+   ["Step 1: setting performance standards (quantitative & qualitative; benchmarks)","E"],
+   ["Step 2: measurement of actual performance (personal observation, sample checking, performance reports)","E"],
+   ["Step 3: comparing actual performance with standards — deviations & their range","E"],
+   ["Step 4: analysing deviations — critical point control & management by exception","E"],
+   ["Step 5: taking corrective action (training, revising standards, repairing machinery etc.)","E"],
+   ["Flowchart of the 5 steps; case-study: identify the step / technique described","E"]]},
+  {name:"Relationship between planning & controlling", items:[
+   ["Planning is prescriptive, controlling is evaluative; planning without controlling is meaningless, controlling without planning is blind","E"],
+   ["Planning is looking ahead, controlling is looking back — yet both are forward-looking","E"],
+   ["Interdependence diagram / explanation with example","S"],
+   ["NCERT exercise + previous-year questions on process & critical point control","S"]]}]},
+{title:"Financial Management", time:"8–10 hrs", hours:9, marks:9, hue:20,
+ focus:"Part B's heavyweight: the three financial decisions and their factors, financial planning, capital structure and working capital. Factor-identification case studies dominate.",
+ groups:[
+  {name:"Concept, role & objectives", items:[
+   ["Business finance & financial management defined: optimal procurement & utilisation of funds","E"],
+   ["Role: size & composition of fixed assets, quantum of current assets, long-term vs short-term financing mix, break-up of long-term financing, items in profit & loss account","E"],
+   ["Primary objective: wealth maximisation (shareholders' wealth, market price of shares) vs profit maximisation","E"]]},
+  {name:"Financial decisions: investment decision", items:[
+   ["Investment decision (capital budgeting): long-term asset mix; also short-term working capital decisions","E"],
+   ["Factors: cash flows of the project, rate of return, investment criteria (risk, cost, benefits)","E"],
+   ["Case-study: identify the decision and the factor affecting it","E"]]},
+  {name:"Financial decisions: financing decision", items:[
+   ["Financing decision: quantum of finance from long-term sources (debt vs equity mix)","E"],
+   ["Factors: cost, risk, floatation costs, cash flow position, fixed operating costs","E"],
+   ["Factors continued: control considerations, state of capital market","E"]]},
+  {name:"Financial decisions: dividend decision", items:[
+   ["Dividend decision: how much profit to distribute vs retain (retained earnings)","E"],
+   ["Factors: amount of earnings, stability of earnings, stability of dividends, growth opportunities","E"],
+   ["Factors continued: cash flow position, shareholders' preference, taxation policy, stock market reaction, access to capital market, legal constraints, contractual constraints","E"],
+   ["Case-study drill: name the dividend factor from the company's situation","E"]]},
+  {name:"Financial planning", items:[
+   ["Financial planning defined: preparation of a financial blueprint of future operations","E"],
+   ["Objectives: ensure availability of funds when required; see that firm does not raise resources unnecessarily","E"],
+   ["Importance: forecasting future situations, avoiding business shocks, coordinating business functions, link between investment & financing decisions, basis of financial control","E"],
+   ["Process of financial planning in brief (objectives → policies → procedures)","S"]]},
+  {name:"Capital structure", items:[
+   ["Capital structure defined: mix of debt & equity (proportion of debt in total capital)","E"],
+   ["Debt vs equity: risk, cost, control, return implications for shareholders","E"],
+   ["Trading on equity: using low-cost debt to raise EPS; favourable when ROI > cost of debt (with numerical illustration)","E"],
+   ["EPS–EBIT relationship: debt increases EPS when ROI exceeds interest rate, decreases it otherwise","E"],
+   ["Factors affecting capital structure: cash flow position, interest coverage ratio (ICR), debt service coverage ratio (DSCR)","E"],
+   ["Factors continued: return on investment (ROI), cost of debt, tax rate, cost of equity, floatation costs","E"],
+   ["Factors continued: risk consideration, flexibility, control, regulatory framework, stock market conditions, capital structure of other companies","E"],
+   ["Case-study drill: identify the capital-structure factor from the data / situation (ICR, DSCR, ROI given)","E"]]},
+  {name:"Fixed capital requirements", items:[
+   ["Fixed capital defined: investment in long-term assets (plant, machinery, land)","E"],
+   ["Factors: nature of business (manufacturing vs trading), scale of operations, choice of technique (capital vs labour intensive)","E"],
+   ["Factors continued: technology upgradation, growth prospects, diversification, financing alternatives (leasing), level of collaboration","E"]]},
+  {name:"Working capital requirements", items:[
+   ["Working capital defined: excess of current assets over current liabilities; net working capital","E"],
+   ["Factors: nature of business, scale of operations, business cycle (boom vs depression), seasonal factors","E"],
+   ["Factors continued: production cycle, credit allowed, credit availed, operating efficiency","E"],
+   ["Factors continued: availability of raw material, growth prospects, level of competition, inflation","E"],
+   ["Fixed vs working capital distinction; case-study: name the factor from the situation","E"],
+   ["NCERT exercise + previous-year factor-identification sets","S"]]}]},
+{title:"Financial Markets", time:"6–8 hrs", hours:7, marks:6, hue:45,
+ focus:"Money vs capital market, primary vs secondary market, stock exchange functions and SEBI. (Deleted: functions/types of financial markets, money-market instruments detail, floatation methods — concepts only.)",
+ groups:[
+  {name:"Financial markets: concept", items:[
+   ["Financial market defined: market for creation & exchange of financial assets","E"],
+   ["Allocation function: channelising savings into most productive investment opportunities (concept level)","E"]]},
+  {name:"Money market", items:[
+   ["Money market defined: market for short-term funds (maturity up to one year)","E"],
+   ["Features: short-term, high liquidity, low risk, no physical location, participants (RBI, banks, financial institutions)","E"],
+   ["Money market instruments at concept level only: treasury bills, commercial paper, call money, certificates of deposit, commercial bills (names & one-line purpose)","S"]]},
+  {name:"Capital market", items:[
+   ["Capital market defined: market for long-term funds (debt & equity, maturity over one year)","E"],
+   ["Money market vs capital market: participants, instruments, investment outlay, duration, liquidity, safety, expected return","E"]]},
+  {name:"Primary market (new issue market)", items:[
+   ["Primary market defined: sale of new securities by companies to investors; company receives funds directly","E"],
+   ["Primary market vs secondary market: buying/selling of new vs existing securities, capital formation, price determination, location","E"]]},
+  {name:"Secondary market & stock exchange", items:[
+   ["Secondary market defined: trading of existing securities between investors; company not directly involved","E"],
+   ["Stock exchange defined (Securities Contracts Regulation Act); NSE & BSE as examples","E"],
+   ["Functions: providing liquidity & marketability, pricing of securities, safety of transactions","E"],
+   ["Functions continued: contributing to economic growth, spreading equity cult, providing scope for speculation","E"],
+   ["Case-study: identify the stock-exchange function from the situation","E"]]},
+  {name:"Trading procedure on a stock exchange", items:[
+   ["Step 1–2: selection of broker (registered, SEBI) → opening demat account with depository participant","E"],
+   ["Step 3–4: placing the order (price & quantity) → executing the order (broker matches buy/sell)","E"],
+   ["Step 5–6: settlement (T+1 rolling settlement, pay-in / pay-out day) → delivery of shares in demat / payment","E"],
+   ["Dematerialisation & depositories (NSDL, CDSL) at concept level","S"]]},
+  {name:"SEBI", items:[
+   ["SEBI established 1988, statutory body 1992; why it was needed (malpractices: price rigging, insider trading, unofficial premium)","E"],
+   ["Objectives: regulate stock exchanges, protect investors' rights, prevent trading malpractices, develop & promote fair practices / code of conduct","E"],
+   ["Regulatory functions: registration of brokers & intermediaries, regulation of takeover bids, calling for information, levying fees","E"],
+   ["Developmental functions: training intermediaries, research & publishing information, flexible approach to capital market development","E"],
+   ["Protective functions: prohibition of fraudulent & unfair trade practices, controlling insider trading, investor education, fair practices code","E"],
+   ["Case-study: classify the SEBI function as regulatory / developmental / protective","E"],
+   ["NCERT exercise + previous-year questions on markets & SEBI","S"]]}]},
+{title:"Marketing Management", time:"8–10 hrs", hours:9, marks:10, hue:70,
+ focus:"The single biggest chapter: marketing mix 4 Ps with every sub-decision. Product, price, place and promotion factor questions fill the paper every year.",
+ groups:[
+  {name:"Marketing: concept & features", items:[
+   ["Marketing defined: process by which firms create value for customers and build strong relationships (NCERT / Kotler)","E"],
+   ["Features: needs & wants, creating a market offering, customer value, exchange mechanism","E"],
+   ["Marketing vs selling: focus, start/end point, means, perspective (difference table)","E"],
+   ["What can be marketed: goods, services, experiences, events, persons, places, properties, organisations, information, ideas","S"]]},
+  {name:"Functions of marketing", items:[
+   ["Gathering & analysing market information; marketing planning","E"],
+   ["Product designing & development; standardisation & grading","E"],
+   ["Packaging & labelling; branding; customer support services","E"],
+   ["Pricing of products; promotion; physical distribution; transportation; storage / warehousing","E"],
+   ["Case-study: identify the marketing function from the activity described","E"]]},
+  {name:"Marketing management philosophies", items:[
+   ["Production concept, product concept, selling concept — core belief of each","S"],
+   ["Marketing concept (customer satisfaction) & societal marketing concept (social welfare)","S"]]},
+  {name:"Marketing mix", items:[
+   ["Marketing mix defined: set of marketing tools — product, price, place, promotion (4 Ps)","E"]]},
+  {name:"Product", items:[
+   ["Product defined: bundle of utilities (functional, psychological, social) satisfying consumer needs","E"],
+   ["Branding: brand, brand name, brand mark, trademark — meanings & difference","E"],
+   ["Advantages of branding to marketers (product differentiation, advertising, pricing power, ease of introduction)","E"],
+   ["Advantages of branding to customers (identification, quality assurance, status symbol)","E"],
+   ["Packaging defined & levels: primary, secondary, transportation packaging (with examples)","E"],
+   ["Importance / functions of packaging: protection, identification, convenience, promotion","E"],
+   ["Labelling defined; functions: describe product, identification, grading, promotion, information required by law","E"],
+   ["Case-study: identify branding / packaging / labelling element from the example","E"]]},
+  {name:"Price", items:[
+   ["Price defined: amount of money customers pay to obtain the product","E"],
+   ["Factors affecting price determination: product cost, utility & demand, extent of competition","E"],
+   ["Factors continued: government & legal regulations, pricing objectives (survival, profit maximisation, market share, quality leadership)","E"],
+   ["Factors continued: marketing methods used (distribution, advertising, sales promotion, credit policy)","E"],
+   ["Case-study: name the pricing factor from the company's pricing decision","E"]]},
+  {name:"Place (physical distribution)", items:[
+   ["Place defined: making products available at the right place & time; physical distribution components","E"],
+   ["Channels of distribution: direct (zero level) & indirect (one, two, three level) — diagrams with examples","E"],
+   ["Factors affecting choice of channel: product related (nature, value, complexity), company related (financial strength, control)","E"],
+   ["Factors continued: competitive factors, market factors (size, geography, quantity), environmental factors (legal, economic)","E"],
+   ["Physical distribution components: order processing, transportation, warehousing, inventory control","E"],
+   ["Case-study: suggest the suitable channel of distribution and justify","E"]]},
+  {name:"Promotion", items:[
+   ["Promotion defined: informing & persuading customers; promotion mix elements","E"],
+   ["Advertising defined; features (paid form, impersonality, identified sponsor); merits (mass reach, expressiveness, legitimacy, economy)","E"],
+   ["Advertising limitations: less forceful, lack of direct feedback, inflexibility, low effectiveness","E"],
+   ["Personal selling defined; features (personal form, two-way, direct feedback); merits & limitations","E"],
+   ["Sales promotion defined: short-term incentives; tools — rebate, discount, refunds, product combinations, quantity gift, instant draw & assigned gift","E"],
+   ["Sales promotion tools continued: lucky draw, usable benefit, full finance @0%, sampling, contests","E"],
+   ["Public relations defined; role: building image, launching products, handling rumours, community relations, counselling management","E"],
+   ["Advertising vs personal selling distinction; case-study: identify the promotion tool used","E"],
+   ["NCERT exercise + previous-year marketing-mix case studies","S"]]}]},
+{title:"Consumer Protection", time:"4–6 hrs", hours:5, marks:5, hue:95,
+ focus:"Consumer Protection Act 2019: rights, responsibilities, redressal machinery and NGOs. Short, scoring, and full of direct case questions.",
+ groups:[
+  {name:"Concept & importance of consumer protection", items:[
+   ["Consumer defined (who buys goods/services for consideration, excluding resale / commercial purpose); consumer protection defined","E"],
+   ["Importance from consumer's viewpoint: consumer ignorance, unorganised consumers, widespread exploitation","E"],
+   ["Importance from business viewpoint: long-term interest, business uses society's resources, social responsibility, government intervention, moral justification","E"]]},
+  {name:"Consumer Protection Act, 2019", items:[
+   ["Act replaced the 1986 Act; scope: all goods & services, all sectors, complaint against unfair trade practices","E"],
+   ["Key 2019 features: Central Consumer Protection Authority (CCPA), e-filing, mediation, product liability, penalties for misleading ads","S"]]},
+  {name:"Rights of consumers", items:[
+   ["Right to safety; right to be informed (quality, quantity, price, ingredients)","E"],
+   ["Right to choose (variety at competitive prices); right to be heard (complaints considered)","E"],
+   ["Right to seek redressal (compensation); right to consumer education","E"],
+   ["Case-study: identify the consumer right violated in the situation","E"]]},
+  {name:"Responsibilities of consumers", items:[
+   ["Be aware of rights & market; buy standardised products (ISI, Agmark, Hallmark marks)","E"],
+   ["Read labels carefully; assert yourself to get a fair deal; be honest in dealings","E"],
+   ["Ask for cash memo; file complaints in appropriate forum; form consumer societies; respect environment","E"]]},
+  {name:"Ways & means of consumer protection", items:[
+   ["Self-regulation by business; business associations (FICCI, CII code of conduct)","E"],
+   ["Consumer awareness; consumer organisations / NGOs; government (legislation & enforcement)","E"]]},
+  {name:"Consumer redressal machinery", items:[
+   ["District Commission: complaints up to ₹50 lakh; state commission: ₹50 lakh–₹2 crore; national commission: above ₹2 crore (2019 Act pecuniary limits)","E"],
+   ["Who can file: consumer, registered consumer association, central/state government, one or more consumers with same interest, legal heir","E"],
+   ["Reliefs available: removal of defect, replacement, refund, compensation, discontinuance of unfair practice, punitive damages","E"],
+   ["Appeals: district → state (45 days) → national (30 days) → Supreme Court","S"],
+   ["Case-study: decide the correct commission for the claim amount given","E"]]},
+  {name:"Role of consumer organisations & NGOs", items:[
+   ["Educating consumers, publishing journals, comparative testing of products","E"],
+   ["Providing legal assistance, filing complaints on behalf of consumers, protesting unfair practices","E"],
+   ["NCERT exercise + previous-year questions on rights & redressal","S"]]}]}
+];
+
+/* ---------- state ---------- */
+var checked = {};           // id -> true (auto-saved to localStorage; export/import to move devices)
+var STORAGE_KEY = "class-12-cbse-business-studies-syllabus-checklist:checkedIds:v1";
+
+function saveProgress(){
+  try{
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Object.keys(checked).sort()));
+  }catch(e){ /* storage unavailable (e.g. private mode) — ticks still work for this session */ }
+}
+function clearSavedProgress(){
+  try{ window.localStorage.removeItem(STORAGE_KEY); }catch(e){}
+}
+function restoreProgress(){
+  var ids;
+  try{ ids = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch(e){ return; }
+  if(!Array.isArray(ids)) return;
+  checked = {};
+  ids.forEach(function(id){ if(itemEls[id]) checked[id] = true; });
+  Object.keys(itemEls).forEach(function(id){
+    var on = !!checked[id];
+    itemEls[id].input.checked = on;
+    itemEls[id].li.classList.toggle("done", on);
+  });
+}
+var filter = "all";
+var query = "";
+var totalItems = 0, totalEssential = 0;
+var chapterEls = [], itemEls = {};   // id -> {li, input, chapterIndex, type}
+var $ = function(id){ return document.getElementById(id); };
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function build(){
+  var main = $("chapters"), dock = $("dock");
+  CHAPTERS.forEach(function(ch, ci){
+    var chTotal = 0, chEss = 0;
+    ch.groups.forEach(function(g){ g.items.forEach(function(it){ chTotal++; if(it[1]==="E") chEss++; }); });
+    totalItems += chTotal; totalEssential += chEss;
+
+    var sec = document.createElement("section");
+    sec.className = "chapter";
+    sec.id = "chapter-" + (ci+1);
+    sec.style.setProperty("--hue", ch.hue);
+    sec.setAttribute("aria-label", "Chapter " + (ci+1) + ": " + ch.title);
+
+    var groupsHtml = "";
+    ch.groups.forEach(function(g, gi){
+      groupsHtml += '<div class="group" data-group="' + gi + '"><h3>' + esc(g.name) +
+        ' <span class="g-count" data-gcount></span></h3><ul class="items">';
+      g.items.forEach(function(it, ii){
+        var id = "c" + (ci+1) + "-g" + (gi+1) + "-i" + (ii+1);
+        groupsHtml += '<li class="item" data-id="' + id + '" data-type="' + it[1] + '">' +
+          '<label><input type="checkbox" id="' + id + '" aria-label="' + esc(it[0]) + '">' +
+          '<span class="txt">' + esc(it[0]) + '</span>' +
+          '<span class="tag ' + it[1].toLowerCase() + '">' + (it[1]==="E" ? "ESSENTIAL" : "SUPPLEMENTARY") + '</span>' +
+          '</label></li>';
+      });
+      groupsHtml += "</ul></div>";
+    });
+
+    sec.innerHTML =
+      '<div class="ch-head"><div class="ch-head-main">' +
+        '<div class="ch-num">' + String(ci+1).padStart(2,"0") + '</div>' +
+        '<div class="ch-titlebox"><h2>' + esc(ch.title) + '</h2><p class="ch-focus">' + esc(ch.focus) + '</p>' +
+        '<div class="ch-meta">' +
+          '<span class="pill">Suggested time <b>' + ch.time + '</b></span>' +
+          '<span class="pill">Board weightage <b>≈ ' + ch.marks + ' marks</b></span>' +
+          '<span class="pill"><b>' + chEss + '</b> essential · <b>' + (chTotal-chEss) + '</b> supplementary</span>' +
+          '<span class="pill count" data-chcount>0 / ' + chTotal + ' done · 0%</span>' +
+        '</div></div>' +
+        '<div class="ch-actions">' +
+          '<button type="button" class="mini-btn" data-act="toggle" aria-expanded="true">Collapse</button>' +
+          '<button type="button" class="mini-btn" data-act="all">Tick all</button>' +
+          '<button type="button" class="mini-btn" data-act="clear">Clear</button>' +
+        '</div>' +
+      '</div><div class="ch-bar"><div class="ch-bar-fill" data-chbar></div></div></div>' +
+      '<div class="ch-body">' + groupsHtml + '</div>';
+    main.appendChild(sec);
+    chapterEls.push({sec:sec, total:chTotal, essential:chEss, hours:ch.hours, title:ch.title});
+
+    var db = document.createElement("button");
+    db.type = "button";
+    db.innerHTML = (ci+1) + '<span class="dot"></span>';
+    db.title = "Chapter " + (ci+1) + ": " + ch.title;
+    db.setAttribute("aria-label", "Go to chapter " + (ci+1) + ": " + ch.title);
+    db.addEventListener("click", function(){
+      sec.classList.remove("collapsed");
+      syncToggleBtn(sec);
+      sec.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block:"start"});
+    });
+    dock.appendChild(db);
+    chapterEls[ci].dockBtn = db;
+
+    sec.querySelectorAll(".item").forEach(function(li){
+      var input = li.querySelector("input");
+      itemEls[li.dataset.id] = {li:li, input:input, chapter:ci, type:li.dataset.type,
+        text: li.querySelector(".txt").textContent.toLowerCase()};
+      input.addEventListener("change", function(){
+        if(input.checked) checked[li.dataset.id] = true; else delete checked[li.dataset.id];
+        li.classList.toggle("done", input.checked);
+        saveProgress();
+        update(); applyFilter();
+      });
+    });
+
+    sec.querySelector('[data-act="toggle"]').addEventListener("click", function(){
+      sec.classList.toggle("collapsed"); syncToggleBtn(sec);
+    });
+    sec.querySelector('[data-act="all"]').addEventListener("click", function(){ setChapter(ci, true); });
+    sec.querySelector('[data-act="clear"]').addEventListener("click", function(){ setChapter(ci, false); });
+
+    sec.addEventListener("pointermove", function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+      sec.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+    });
+  });
+}
+
+function syncToggleBtn(sec){
+  var btn = sec.querySelector('[data-act="toggle"]');
+  var collapsed = sec.classList.contains("collapsed");
+  btn.textContent = collapsed ? "Expand" : "Collapse";
+  btn.setAttribute("aria-expanded", String(!collapsed));
+}
+
+function setChapter(ci, value){
+  Object.keys(itemEls).forEach(function(id){
+    var rec = itemEls[id];
+    if(rec.chapter !== ci) return;
+    rec.input.checked = value;
+    rec.li.classList.toggle("done", value);
+    if(value) checked[id] = true; else delete checked[id];
+  });
+  saveProgress();
+  update(); applyFilter();
+  toast(value ? "Chapter " + (ci+1) + " fully ticked." : "Chapter " + (ci+1) + " cleared.");
+}
+
+function counts(){
+  var done = 0, essDone = 0, chaptersDone = 0, hoursLeft = 0;
+  var perChapter = chapterEls.map(function(){ return 0; });
+  Object.keys(checked).forEach(function(id){
+    var rec = itemEls[id]; if(!rec) return;
+    done++; perChapter[rec.chapter]++;
+    if(rec.type === "E") essDone++;
+  });
+  chapterEls.forEach(function(ch, ci){
+    if(perChapter[ci] === ch.total) chaptersDone++;
+    hoursLeft += ch.hours * (1 - perChapter[ci]/ch.total);
+  });
+  return {done:done, essDone:essDone, chaptersDone:chaptersDone, hoursLeft:hoursLeft, perChapter:perChapter};
+}
+
+var RING_C = 2 * Math.PI * 62;
+function update(){
+  var c = counts();
+  var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+  $("overallPct").textContent = pct + "%";
+  $("statDone").textContent = c.done + " / " + totalItems;
+  $("statEssential").textContent = c.essDone + " / " + totalEssential;
+  $("statChapters").textContent = c.chaptersDone + " / 12";
+  $("statTime").textContent = c.hoursLeft < 0.5 ? "0 hrs" : "≈ " + Math.round(c.hoursLeft) + " hrs";
+  $("barFill").style.width = pct + "%";
+  $("barTrack").setAttribute("aria-valuenow", pct);
+  var ring = $("ringFg");
+  ring.style.strokeDasharray = RING_C;
+  ring.style.strokeDashoffset = RING_C * (1 - (totalItems ? c.done/totalItems : 0));
+
+  var msg;
+  if(c.done === 0) msg = "<strong>Start with Chapter 1.</strong> One honest tick at a time.";
+  else if(pct < 25) msg = "<strong>Momentum building.</strong> Keep the essential topics first in every chapter.";
+  else if(pct < 50) msg = "<strong>Quarter-plus done.</strong> Mix in previous-year questions as you finish each chapter.";
+  else if(pct < 75) msg = "<strong>Past halfway.</strong> Start timed revision of the early chapters alongside new ones.";
+  else if(pct < 100) msg = "<strong>Final stretch.</strong> Supplementary topics and full-paper mocks now.";
+  else msg = "<strong>Syllabus complete.</strong> Now it is only revision, PYQs and mock papers. Go get those marks.";
+  $("barMsg").innerHTML = msg;
+
+  chapterEls.forEach(function(ch, ci){
+    var d = c.perChapter[ci], p = Math.round(d/ch.total*100);
+    ch.sec.querySelector("[data-chcount]").textContent = d + " / " + ch.total + " done · " + p + "%";
+    ch.sec.querySelector("[data-chbar]").style.width = p + "%";
+    ch.sec.classList.toggle("done", d === ch.total);
+    ch.dockBtn.classList.toggle("complete", d === ch.total);
+    ch.dockBtn.classList.toggle("partial", d > 0 && d < ch.total);
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var items = g.querySelectorAll(".item"), gd = 0;
+      items.forEach(function(li){ if(checked[li.dataset.id]) gd++; });
+      g.querySelector("[data-gcount]").textContent = gd + "/" + items.length;
+    });
+  });
+}
+
+function applyFilter(){
+  var anyVisible = false;
+  chapterEls.forEach(function(ch){
+    var chVisible = false;
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var gVisible = false;
+      g.querySelectorAll(".item").forEach(function(li){
+        var rec = itemEls[li.dataset.id];
+        var isDone = !!checked[li.dataset.id];
+        var show = true;
+        if(filter === "E" || filter === "S") show = rec.type === filter;
+        else if(filter === "remaining") show = !isDone;
+        else if(filter === "done") show = isDone;
+        if(show && query) show = rec.text.indexOf(query) !== -1;
+        li.style.display = show ? "" : "none";
+        if(show) gVisible = true;
+      });
+      g.style.display = gVisible ? "" : "none";
+      if(gVisible) chVisible = true;
+    });
+    ch.sec.style.display = chVisible ? "" : "none";
+    if(chVisible) anyVisible = true;
+  });
+  $("emptyState").classList.toggle("show", !anyVisible);
+}
+
+/* ---------- toast ---------- */
+var toastTimer = null;
+function toast(text){
+  var t = $("toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+}
+
+function reducedMotion(){
+  return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/* ---------- controls ---------- */
+function wireControls(){
+  $("filterSeg").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-filter]"); if(!btn) return;
+    filter = btn.dataset.filter;
+    this.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    applyFilter();
+  });
+  $("searchInput").addEventListener("input", function(){
+    query = this.value.trim().toLowerCase(); applyFilter();
+  });
+  $("expandBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.remove("collapsed"); syncToggleBtn(ch.sec); });
+  });
+  $("collapseBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.add("collapsed"); syncToggleBtn(ch.sec); });
+    window.scrollTo({top:0, behavior: reducedMotion() ? "auto" : "smooth"});
+  });
+
+  var modal = $("resetModal");
+  $("resetBtn").addEventListener("click", function(){
+    var c = counts();
+    $("resetText").textContent = c.done === 0
+      ? "There are no ticks to clear yet — your checklist is already at zero."
+      : "All " + c.done + " ticked subtopics across the 12 chapters will be cleared, including the progress saved in this browser. Export your progress first if you want a backup.";
+    modal.classList.add("show");
+    $("resetCancel").focus();
+  });
+  $("resetCancel").addEventListener("click", function(){ modal.classList.remove("show"); });
+  modal.addEventListener("click", function(e){ if(e.target === modal) modal.classList.remove("show"); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modal.classList.remove("show");
+  });
+  $("resetConfirm").addEventListener("click", function(){
+    checked = {};
+    clearSavedProgress();
+    Object.keys(itemEls).forEach(function(id){
+      itemEls[id].input.checked = false;
+      itemEls[id].li.classList.remove("done");
+    });
+    modal.classList.remove("show");
+    update(); applyFilter();
+    toast("Progress reset. Fresh start — Chapter 1 awaits.");
+  });
+
+  $("exportBtn").addEventListener("click", function(){
+    var c = counts();
+    var payload = {
+      app: "Class 12 CBSE Business Studies Syllabus Checklist",
+      exportedAt: new Date().toISOString(),
+      completed: c.done, total: totalItems,
+      percent: totalItems ? Math.round(c.done/totalItems*100) : 0,
+      checkedIds: Object.keys(checked).sort()
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "business-studies-syllabus-progress.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    toast("Progress exported — " + c.done + " of " + totalItems + " subtopics saved to file.");
+  });
+
+  $("importBtn").addEventListener("click", function(){ $("importFile").click(); });
+  $("importFile").addEventListener("change", function(){
+    var file = this.files && this.files[0];
+    this.value = "";
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      try{
+        var data = JSON.parse(reader.result);
+        var ids = Array.isArray(data) ? data : data.checkedIds;
+        if(!Array.isArray(ids)) throw new Error("bad file");
+        checked = {};
+        var applied = 0;
+        ids.forEach(function(id){ if(itemEls[id]){ checked[id] = true; applied++; } });
+        Object.keys(itemEls).forEach(function(id){
+          var on = !!checked[id];
+          itemEls[id].input.checked = on;
+          itemEls[id].li.classList.toggle("done", on);
+        });
+        saveProgress();
+        update(); applyFilter();
+        toast("Progress imported — " + applied + " subtopics ticked.");
+      }catch(err){
+        toast("That file could not be read. Import a progress file exported from this checklist.");
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var c = counts();
+    var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+    var lines = ["Class 12 CBSE Business Studies — syllabus progress: " + pct + "% (" + c.done + "/" + totalItems + " subtopics, " +
+      c.essDone + "/" + totalEssential + " essential)"];
+    chapterEls.forEach(function(ch, ci){
+      lines.push((ci+1) + ". " + ch.title + " — " + c.perChapter[ci] + "/" + ch.total +
+        " (" + Math.round(c.perChapter[ci]/ch.total*100) + "%)");
+    });
+    var text = lines.join("\n");
+    function done(){ toast("Summary copied to clipboard."); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  var dash = $("dash");
+  dash.addEventListener("pointermove", function(e){
+    var r = dash.getBoundingClientRect();
+    dash.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+    dash.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+  });
+}
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  ta.remove();
+}
+
+/* ---------- reveal + dock active state ---------- */
+function wireObservers(){
+  if(!("IntersectionObserver" in window) || reducedMotion()){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.04});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+  if("IntersectionObserver" in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          chapterEls.forEach(function(ch){
+            ch.dockBtn.classList.toggle("active", ch.sec === en.target);
+          });
+        }
+      });
+    }, {rootMargin: "-30% 0px -55% 0px"});
+    chapterEls.forEach(function(ch){ io2.observe(ch.sec); });
+  }
+}
+
+/* ---------- particle field (vgpu-style backdrop) ---------- */
+function particles(){
+  var canvas = $("particles"), ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  var W, H, pts = [], raf = null;
+  var COLORS = ["46,230,184","25,184,214","155,123,255","255,201,77"];
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    var n = Math.min(110, Math.floor(W * H / 16000));
+    pts = [];
+    for(var i=0;i<n;i++){
+      pts.push({x:Math.random()*W, y:Math.random()*H,
+        vx:(Math.random()-.5)*.32, vy:(Math.random()-.5)*.32,
+        r:Math.random()*1.7+.5, c:COLORS[i%COLORS.length], a:Math.random()*.55+.2});
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){
+      var p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if(p.x<0) p.x=W; if(p.x>W) p.x=0; if(p.y<0) p.y=H; if(p.y>H) p.y=0;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = "rgba(" + p.c + "," + p.a + ")"; ctx.fill();
+    }
+    for(var a=0;a<pts.length;a++) for(var b=a+1;b<pts.length;b++){
+      var dx=pts[a].x-pts[b].x, dy=pts[a].y-pts[b].y, d=dx*dx+dy*dy;
+      if(d<12100){
+        ctx.beginPath(); ctx.moveTo(pts[a].x,pts[a].y); ctx.lineTo(pts[b].x,pts[b].y);
+        ctx.strokeStyle = "rgba(46,230,184," + (0.10*(1-d/12100)) + ")";
+        ctx.lineWidth = 1; ctx.stroke();
+      }
+    }
+    raf = requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  if(reducedMotion()){ draw(); cancelAnimationFrame(raf); return; }
+  draw();
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ cancelAnimationFrame(raf); raf=null; }
+    else if(!raf){ draw(); }
+  });
+}
+
+build();
+restoreProgress();
+wireControls();
+update();
+applyFilter();
+wireObservers();
+particles();
+</script>
+</body>
+</html>
